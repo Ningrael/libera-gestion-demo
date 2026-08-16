@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/libera-gestion-demo/sw.js', { scope: '/libera-gestion-demo/' })})}
